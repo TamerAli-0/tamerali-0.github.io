@@ -1,0 +1,18 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aircast.app",
+      "sha256_cert_fingerprints": ["EE:3E:FB:22:1D:2D:C6:0C:9E:1B:03:99:36:FA:A2:10:EF:A8:0B:6F:5D:89:74:5C:FD:23:D7:7C:A4:1C:0F:8A"]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.aircast.app.debug",
+      "sha256_cert_fingerprints": ["EE:3E:FB:22:1D:2D:C6:0C:9E:1B:03:99:36:FA:A2:10:EF:A8:0B:6F:5D:89:74:5C:FD:23:D7:7C:A4:1C:0F:8A"]
+    }
+  }
+]
